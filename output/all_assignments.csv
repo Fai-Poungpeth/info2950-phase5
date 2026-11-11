@@ -1,0 +1,439 @@
+group,size,order,student,theme,qid,text
+1,4,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+1,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+1,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+1,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+1,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+1,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+1,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+1,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+2,3,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+2,3,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+2,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+2,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+2,3,5,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+2,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+3,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+3,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+3,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+3,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+3,3,5,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+3,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+4,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+4,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+4,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+4,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+4,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+4,3,6,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+5,4,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+5,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+5,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+5,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+5,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+5,4,6,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+5,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+5,4,8,P4,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+6,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+6,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+6,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+6,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+7,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+7,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+7,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+7,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+7,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+7,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+8,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+8,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+8,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+8,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+9,3,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+9,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+9,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+9,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+9,3,5,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+9,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+10,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+10,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+10,4,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+10,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+10,4,5,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+10,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+10,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+10,4,8,P4,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+11,4,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+11,4,2,P2,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+11,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+11,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+11,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+11,4,6,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+11,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+11,4,8,P4,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+12,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+12,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+12,3,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+12,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+12,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+12,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+13,2,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+13,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+13,2,3,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+13,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+14,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+14,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+14,3,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+14,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+14,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+14,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+15,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+15,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+15,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+15,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+15,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+15,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+16,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+16,3,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+16,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+16,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+16,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+16,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+17,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+17,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+17,3,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+17,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+17,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+17,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+18,4,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+18,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+18,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+18,4,4,P4,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+18,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+18,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+18,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+18,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+19,2,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+19,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+19,2,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+19,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+20,2,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+20,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+20,2,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+20,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+21,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+21,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+21,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+21,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+21,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+21,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+22,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+22,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+22,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+22,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+22,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+22,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+23,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+23,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+23,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+23,4,4,P4,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+23,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+23,4,6,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+23,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+23,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+24,4,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+24,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+24,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+24,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+24,4,5,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+24,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+24,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+24,4,8,P4,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+25,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+25,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+25,3,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+25,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+25,3,5,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+25,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+26,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+26,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+26,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+26,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+26,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+26,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+27,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+27,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+27,4,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+27,4,4,P4,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+27,4,5,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+27,4,6,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+27,4,7,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+27,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+28,3,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+28,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+28,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+28,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+28,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+28,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+29,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+29,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+29,2,3,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+29,2,4,P2,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+30,4,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+30,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+30,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+30,4,4,P4,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+30,4,5,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+30,4,6,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+30,4,7,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+30,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+31,4,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+31,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+31,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+31,4,4,P4,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+31,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+31,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+31,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+31,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+32,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+32,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+32,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+32,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+33,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+33,4,2,P2,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+33,4,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+33,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+33,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+33,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+33,4,7,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+33,4,8,P4,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+34,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+34,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+34,2,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+34,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+35,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+35,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+35,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+35,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+35,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+35,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+36,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+36,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+36,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+36,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+36,3,5,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+36,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+37,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+37,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+37,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+37,4,4,P4,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+37,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+37,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+37,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+37,4,8,P4,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+38,2,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+38,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+38,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+38,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+39,4,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+39,4,2,P2,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+39,4,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+39,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+39,4,5,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+39,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+39,4,7,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+39,4,8,P4,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+40,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+40,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+40,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+40,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+40,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+40,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+41,3,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+41,3,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+41,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+41,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+41,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+41,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+42,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+42,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+42,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+42,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+42,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+42,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+43,2,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+43,2,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+43,2,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+43,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+44,4,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+44,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+44,4,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+44,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+44,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+44,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+44,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+44,4,8,P4,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+45,3,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+45,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+45,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+45,3,4,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+45,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+45,3,6,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+46,3,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+46,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+46,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+46,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+46,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+46,3,6,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+47,2,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+47,2,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+47,2,3,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+47,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+48,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+48,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+48,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+48,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+48,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+48,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+49,2,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+49,2,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+49,2,3,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+49,2,4,P2,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+50,3,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+50,3,2,P2,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+50,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+50,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+50,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+50,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+51,2,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+51,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+51,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+51,2,4,P2,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+52,3,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+52,3,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+52,3,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+52,3,4,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+52,3,5,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+52,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+53,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+53,4,2,P2,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+53,4,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+53,4,4,P4,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+53,4,5,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+53,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+53,4,7,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+53,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+54,2,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+54,2,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+54,2,3,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+54,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+55,1,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+55,1,2,P1,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+55,1,3,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+55,1,4,P1,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+56,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+56,4,2,P2,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+56,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+56,4,4,P4,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+56,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+56,4,6,P2,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+56,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+56,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+57,4,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+57,4,2,P2,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+57,4,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+57,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+57,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+57,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+57,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+57,4,8,P4,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+58,1,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+58,1,2,P1,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+58,1,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+58,1,4,P1,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+59,2,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+59,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+59,2,3,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+59,2,4,P2,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+60,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+60,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+60,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+60,4,4,P4,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+60,4,5,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+60,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+60,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+60,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+61,4,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+61,4,2,P2,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+61,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+61,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+61,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+61,4,6,P2,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+61,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+61,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+62,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+62,4,2,P2,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+62,4,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+62,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+62,4,5,P1,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+62,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+62,4,7,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+62,4,8,P4,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+63,2,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+63,2,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+63,2,3,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+63,2,4,P2,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+64,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+64,3,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+64,3,3,P3,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+64,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+64,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+64,3,6,P3,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+65,2,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+65,2,2,P2,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+65,2,3,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+65,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+66,3,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+66,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+66,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+66,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+66,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+66,3,6,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+67,2,1,P1,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+67,2,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+67,2,3,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+67,2,4,P2,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+68,4,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+68,4,2,P2,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+68,4,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+68,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+68,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+68,4,6,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+68,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+68,4,8,P4,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+69,4,1,P1,1,T1-Q1,"Describe your main research question and what motivated it, as well as alternative directions you had considered."
+69,4,2,P2,1,T1-Q2,"Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken."
+69,4,3,P3,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+69,4,4,P4,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+69,4,5,P1,3,T3-Q2,"Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?"
+69,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+69,4,7,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."
+69,4,8,P4,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+70,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+70,3,2,P2,2,T2-Q3,"Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data."
+70,3,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+70,3,4,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+70,3,5,P2,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+70,3,6,P3,4,T4-Q2,Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.
+71,4,1,P1,1,T1-Q3,Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?
+71,4,2,P2,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+71,4,3,P3,2,T2-Q1,Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.
+71,4,4,P4,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+71,4,5,P1,3,T3-Q1,What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.
+71,4,6,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+71,4,7,P3,4,T4-Q1,"Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds."
+71,4,8,P4,4,T4-Q3,Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.
+72,3,1,P1,1,T1-Q4,"Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude."
+72,3,2,P2,2,T2-Q4,"Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?"
+72,3,3,P3,2,T2-Q2,Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.
+72,3,4,P1,3,T3-Q4,"Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open."
+72,3,5,P2,3,T3-Q3,"Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked."
+72,3,6,P3,4,T4-Q4,"Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified."

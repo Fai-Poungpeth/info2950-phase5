@@ -1,0 +1,201 @@
+{
+  "levels": ["Exceptional", "Above average", "Average", "Below average", "Lacking", "No response / Extremely limited."],
+  "themes": {
+    "1": {
+      "name": "Project motivation and early decisions",
+      "questions": {
+        "1": {
+          "text": "Describe your main research question and what motivated it, as well as alternative directions you had considered.",
+          "rubric": [
+            "States a precise research question and explains its motivation and stakes. Describes meaningful alternatives and why the group considered them.",
+            "Clearly explains the research question, its motivation, and relevant alternative directions with specific project context.",
+            "States the research question and a reasonable motivation. Identifies relevant alternatives with a basic explanation.",
+            "Gives a vague question or motivation, or describes alternatives with little connection to the project.",
+            "Identifies a relevant aspect of the research question or its motivation, but gives a fragmentary account and cannot explain the alternatives.",
+            "No response, or only names the project topic without conveying a research question, motivation, or other relevant understanding."
+          ]
+        },
+        "2": {
+          "text": "Explain how specific characteristics of your data source influenced the direction you took your project, as opposed to potential alternative directions you could have taken.",
+          "rubric": [
+            "Uses concrete data characteristics to compare the chosen direction with alternatives. Explains why the resulting scope is feasible and what the rejected directions would require.",
+            "Connects specific data characteristics to choosing the current direction and rejecting alternatives. Gives a clear, credible rationale.",
+            "Identifies relevant features of the data and gives a reasonable explanation for choosing the current direction over alternatives.",
+            "Mentions the data or alternatives but gives little explanation of how the data shaped the choice.",
+            "Identifies a real feature of the data or a relevant alternative, but weakly or incorrectly connects it to the chosen direction.",
+            "No response, or only names the data or direction without conveying relevant understanding of how the data shaped the choice."
+          ]
+        },
+        "3": {
+          "text": "Describe one early decision about data collection and combination. What constraint or quality concern shaped the decision?",
+          "rubric": [
+            "Explains a concrete collection or combination decision and the constraint that shaped it. Uses project details to justify the choice and its tradeoff.",
+            "Describes a specific collection or combination decision. Clearly explains the relevant constraint or quality concern and the response.",
+            "Identifies a real early decision and a relevant constraint or quality concern. Gives a reasonable basic rationale.",
+            "Names an early step but gives a weak or unclear account of the constraint or how it shaped the decision.",
+            "Identifies an actual collection or combination step, but gives little meaningful explanation of the decision or constraint.",
+            "No response, or only names a source or tool without conveying relevant understanding of a collection or combination decision."
+          ]
+        },
+        "4": {
+          "text": "Describe a data cleaning decision at Phase 2, and how it affected what your project could conclude.",
+          "rubric": [
+            "Explains a specific Phase 2 cleaning decision accurately. Traces how it changed the observations or measurements and the conclusions they could support.",
+            "Describes a specific Phase 2 cleaning decision and its rationale. Clearly connects the decision to the interpretation or scope of conclusions.",
+            "Identifies a Phase 2 cleaning decision and gives a broadly correct explanation of its effect on possible conclusions.",
+            "Names a cleaning step but gives little or partly incorrect explanation of how it affected the conclusions.",
+            "Identifies an actual Phase 2 cleaning step, but gives a fragmentary or largely incorrect account of its effect on conclusions.",
+            "No response, or only lists cleaning terms without conveying relevant understanding of an actual decision or its implications."
+          ]
+        }
+      }
+    },
+    "2": {
+      "name": "Exploratory analysis and evaluation",
+      "questions": {
+        "1": {
+          "text": "Choose one plot or summary statistic from your EDA. Explain the course concept it illustrates and how it informed your research question or analysis.",
+          "rubric": [
+            "Interprets the display or statistic accurately in context. Explains the course concept and shows how the finding shaped a justified analytical decision.",
+            "Accurately explains a specific EDA result and its course concept. Gives a clear link to the research question or analysis.",
+            "Describes a relevant display or statistic correctly. Names an appropriate concept and gives a basic link to the analysis.",
+            "Describes the output superficially or confuses its meaning. The concept or connection to the analysis is weak.",
+            "Correctly identifies some aspect of an EDA finding, but cannot meaningfully explain the course concept or its role in the analysis.",
+            "No response, or only names a plot or statistic without conveying relevant understanding of a finding or concept."
+          ]
+        },
+        "2": {
+          "text": "Describe an EDA check that helped you assess data quality or an analysis assumption. Explain what you found and how it affected your analysis.",
+          "rubric": [
+            "Explains a specific check and its result accurately. Shows how the finding affected validity and justifies the analytical response.",
+            "Explains a relevant quality or assumption check, its finding, and a clear consequence for the analysis.",
+            "Describes a relevant EDA check and finding. Gives a reasonable account of its effect on the analysis.",
+            "Names a check but does not clearly explain what it found or how the finding affected the analysis.",
+            "Identifies an actual data check or observation, but largely misunderstands its purpose or consequence for the analysis.",
+            "No response, or only names a check without conveying relevant understanding of its purpose, finding, or effect."
+          ]
+        },
+        "3": {
+          "text": "Choose one model used in your project. Compare it with a reasonable alternative, such as a simpler model or a different choice of predictors, and explain why your chosen model fits your research question and data.",
+          "rubric": [
+            "Justifies the model through a concrete comparison with a suitable alternative. Explains how the research question, data, or assumptions make the chosen tradeoff appropriate.",
+            "Explains why the model fits the research question. Clearly compares a plausible alternative and justifies the current choice.",
+            "Gives a reasonable rationale for the model, a plausible alternative, and a basic explanation of why the current model was chosen.",
+            "Offers a generic rationale or weak alternative. The comparison or reason for choosing the current model is incomplete or partly incorrect.",
+            "Correctly identifies an aspect of the model or alternative, but gives little meaningful comparison or largely misunderstands why the model fits.",
+            "No response, or only names models without conveying relevant understanding of their purpose, fit, or comparison."
+          ]
+        },
+        "4": {
+          "text": "Describe one decision after Phase 2 to change or retain your data. What evidence informed that decision, and how did it affect your analysis?",
+          "rubric": [
+            "Explains a specific decision after Phase 2 to change or retain the data. Uses concrete evidence to justify it and traces its consequences for the analysis.",
+            "Clearly explains the decision and the evidence that informed it. Gives a sound account of its effect on the analysis.",
+            "Identifies a real decision after Phase 2, gives a reasonable evidential basis, and explains a basic effect on the analysis.",
+            "Describes a decision vaguely or gives weak evidence. The rationale or effect on the analysis is incomplete or partly incorrect.",
+            "Identifies a real decision or observation after Phase 2, but gives little meaningful reasoning about the evidence or its effect on the analysis.",
+            "No response, or only says the data changed or stayed the same without conveying relevant understanding of a decision or observation."
+          ]
+        }
+      }
+    },
+    "3": {
+      "name": "Development since Phase 3",
+      "questions": {
+        "1": {
+          "text": "What was the most substantial change from your Phase 3 draft to your final report? Explain why it was needed and use evidence to describe its effect.",
+          "rubric": [
+            "Compares draft and final work precisely. Uses evidence to explain why the change mattered and how it affected validity or interpretation.",
+            "Describes a consequential change and its rationale. Uses specific evidence to explain the effect.",
+            "Identifies a real change since the draft. Gives a reasonable motivation and a basic account of its effect.",
+            "Names a change but gives little evidence of why it was needed or what it accomplished.",
+            "Identifies a real change or retained choice, but gives little meaningful explanation of its rationale or effect.",
+            "No response, or only states that the project improved without conveying relevant understanding of a change or retained choice."
+          ]
+        },
+        "2": {
+          "text": "Describe one question or concern raised during the Phase 3 review period (either from peers or mentors). How did your group respond, and what evidence supports that response?",
+          "rubric": [
+            "Traces a specific reviewer concern to a justified response. Uses evidence to assess whether the concern was resolved and acknowledges any remaining limit.",
+            "Explains the reviewer concern and a justified response. Gives specific evidence supporting that response.",
+            "Identifies a reviewer question or concern and explains a reasonable response with some supporting evidence.",
+            "Recalls feedback vaguely or describes a response without explaining its rationale or evidence.",
+            "Identifies a real reviewer concern or response, but largely misstates its rationale, evidence, or resolution.",
+            "No response, or only mentions receiving feedback without conveying relevant understanding of a concern or response."
+          ]
+        },
+        "3": {
+          "text": "Choose one conclusion from your draft. Explain how it changed or became better supported in the final report. If it stayed the same, explain what you checked.",
+          "rubric": [
+            "Compares a specific draft conclusion with the final claim. Explains how new evidence or checks changed the claim or justified retaining it.",
+            "Explains whether a conclusion changed. Uses specific results or checks to support the final wording.",
+            "Identifies a conclusion and describes how evidence changed or supported it after the draft.",
+            "States a final conclusion but gives a weak or unclear account of development since the draft.",
+            "Correctly identifies an aspect of a conclusion, but gives little meaningful explanation of its development or supporting checks.",
+            "No response, or repeats a conclusion without conveying relevant understanding of its meaning, development, or support."
+          ]
+        },
+        "4": {
+          "text": "Choose a question your group posed to reviewers in Phase 3. Explain how you resolved the question in Phase 4, or why the question remains open.",
+          "rubric": [
+            "Clearly explains the reviewer question and uses evidence to justify its current answer or open status.",
+            "Explains the question, its current answer or remaining uncertainty, and supporting evidence.",
+            "Identifies a question for reviewers and gives a broadly correct account of its current status.",
+            "Identifies a question but weakly explains its status or evidence.",
+            "Identifies a real question for reviewers or a relevant result, but gives a fragmentary or largely incorrect account of its status.",
+            "No response, or only mentions reviewer questions without conveying relevant understanding of a question or its status."
+          ]
+        }
+      }
+    },
+    "4": {
+      "name": "Generalizability to a new context",
+      "questions": {
+        "1": {
+          "text": "Suppose you extended your project to [new population or setting]. Which finding or approach might transfer, and which might not? Explain one relevant difference and how you would check whether your conclusion still holds.",
+          "rubric": [
+            "Connects a specific population or setting difference to a plausible change in the finding. Proposes a feasible check and bounds the transfer claim.",
+            "Explains what may transfer and what may not. Connects a relevant contextual difference to a suitable validation check.",
+            "Identifies a relevant difference and a plausible limit on transfer. Proposes a basic way to check the conclusion.",
+            "Names a broad difference but does not explain its consequence. The proposed check is vague or weak.",
+            "Identifies a relevant finding or contextual difference, but largely misunderstands transfer or cannot explain a meaningful check.",
+            "No response, or only repeats the new setting without conveying relevant understanding of transfer or a contextual difference."
+          ]
+        },
+        "2": {
+          "text": "Suppose you repeated your project in [new time period and changed conditions]. What might change in the data or relationships? Explain what you would retain or revise and how you would evaluate whether the original conclusion still applies.",
+          "rubric": [
+            "Explains how changed conditions could alter data or relationships. Justifies an adaptation and a feasible evaluation with a clear limit on transfer.",
+            "Connects the new period to a plausible change. Explains a justified revision or retained choice and an appropriate evaluation.",
+            "Identifies a plausible change over time. Gives a reasonable adaptation and a basic way to assess continued validity.",
+            "Gives a generic account of change over time. Adaptation or evaluation is weakly connected to the original project.",
+            "Identifies a relevant feature of the new period, but gives little meaningful reasoning about adaptation or evaluation.",
+            "No response, or only states that time has changed without conveying relevant understanding of its possible implications."
+          ]
+        },
+        "3": {
+          "text": "Suppose you addressed the same research question using [new source or measurement]. What would you need to check before comparing results? Explain one adaptation and what evidence would support or limit transfer of your original conclusion.",
+          "rubric": [
+            "Explains a concrete comparability risk from the new source or measure. Justifies an adaptation and evidence needed to bound the transfer claim.",
+            "Identifies a relevant comparability check. Explains a sensible adaptation and evidence that would support or limit transfer.",
+            "Identifies a source or measurement difference. Gives a plausible adaptation and a basic check before transferring the conclusion.",
+            "Notes that sources differ but does not explain the effect. Adaptation or comparison evidence is vague.",
+            "Identifies a relevant difference in the source or measurement, but largely misunderstands comparability or cannot explain a meaningful adaptation or check.",
+            "No response, or only repeats that the source differs without conveying relevant understanding of comparability or adaptation."
+          ]
+        },
+        "4": {
+          "text": "Suppose you used your project’s findings to guide [a new decision or practical application]. Which conclusions would be useful, and which might require caution? Explain one additional assumption this use would require and how you would check whether it is justified.",
+          "rubric": [
+            "Distinguishes useful findings from claims needing caution. Explains why an additional application assumption matters and proposes a feasible check with a clear consequence for the decision.",
+            "Connects findings to the application and explains an appropriate caution. Identifies a relevant additional assumption and a suitable way to check it.",
+            "Identifies a useful conclusion and a relevant caution. Gives a plausible additional assumption and a basic check before applying the findings.",
+            "Gives a broad application but weakly explains caution or an additional assumption. The proposed check is vague or poorly connected.",
+            "Identifies a relevant finding or application, but largely misunderstands its limits or cannot explain an additional assumption and check.",
+            "No response, or only states that the findings are useful without conveying relevant understanding of an application, caution, or assumption."
+          ]
+        }
+      }
+    }
+  }
+}
