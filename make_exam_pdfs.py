@@ -1,4 +1,4 @@
-"""Generate one oral-exam grading sheet (PDF) per group.
+"""Generate a single oral-exam grading sheet (PDF) for one group.
 
 Rules
 -----
@@ -17,11 +17,17 @@ Rules
 Sheets are plain text (no form fields) so they convert cleanly to Google Docs;
 interviewers fill in Interviewer, P1..Pn names, Score and Notes after converting.
 
-Usage:  .venv/bin/python make_exam_pdfs.py [--seed N] [--out DIR]
+Usage (group size sets the number of questions: 1 or 2 -> 4, 3 -> 6, 4 -> 8):
+  Terminal:     .venv/bin/python make_exam_pdfs.py SIZE [FILENAME] [--seed N]
+                .venv/bin/python make_exam_pdfs.py 3 group12_exam
+  From Python:  from make_exam_pdfs import make_exam
+                make_exam(3, "group12_exam")
+
+A bare filename is saved in output/; ".pdf" is added if missing. A path with a
+folder (e.g. ~/Desktop/makeup.pdf) is saved exactly there.
 """
 
 import argparse
-import csv
 import json
 import random
 from collections import Counter
@@ -73,7 +79,7 @@ def check(size, rows):
         assert len(ts) == len(set(ts)), (s, ts)
 
 
-def write_pdf(path, gid, size, rows):
+def write_pdf(path, size, rows):
     ss = getSampleStyleSheet()
     body = ParagraphStyle("body", parent=ss["BodyText"], fontSize=10, leading=13)
     cell = ParagraphStyle("cell", parent=body, fontSize=9, leading=11.5)
@@ -85,18 +91,17 @@ def write_pdf(path, gid, size, rows):
 
     doc = SimpleDocTemplate(str(path), pagesize=letter, leftMargin=0.7 * inch, rightMargin=0.7 * inch,
                             topMargin=0.6 * inch, bottomMargin=0.6 * inch,
-                            title=f"Phase 5 Oral Exam — Group {gid}")
+                            title="Phase 5 Oral Exam")
     full_w = letter[0] - 1.4 * inch
     label = "Individual" if size == 1 else f"{size} students"
     story = [
         Paragraph("Phase 5 Oral Exam", h1),
-        Paragraph(f"Group {gid} · {label} · {len(rows)} questions · 2 minutes per question", sub),
+        Paragraph(f"{label} · {len(rows)} questions · 2 minutes per question", sub),
         Spacer(1, 10),
         Paragraph("<b>Interviewer:</b>", body),
         Spacer(1, 4),
     ]
-    for p in range(1, size + 1):
-        story.append(Paragraph(f"<b>P{p}:</b>", body))
+    story.append(Paragraph("<b>Group:</b>", body))
     story.append(Spacer(1, 10))
 
     for r in rows:
@@ -129,33 +134,54 @@ def write_pdf(path, gid, size, rows):
     doc.build(story)
 
 
+def resolve_path(filename, size):
+    if not filename:
+        filename = f"exam_{size}_students"
+    path = Path(filename).expanduser()
+    if path.suffix.lower() != ".pdf":
+        path = path.with_name(path.name + ".pdf")
+    if path.parent == Path("."):
+        path = HERE / "output" / path
+    return path
+
+
+def make_exam(size, filename=None, seed=None):
+    """Create ONE exam PDF for a group of `size` students (1-4).
+
+    size:     number of students; sets the number of questions
+              (1 or 2 students -> 4 questions, 3 -> 6, 4 -> 8).
+    filename: name of the PDF, e.g. "group12_exam" or "~/Desktop/makeup.pdf".
+              A bare name is saved in output/; ".pdf" is added if missing.
+              Default: "exam_<size>_students.pdf".
+    seed:     optional; the same seed always gives the same questions.
+              Leave as None for a fresh random draw each call.
+
+    Returns (path, rows), where rows lists each question with its assigned
+    student (P1..Pn) and question-bank id.
+    """
+    if size not in THEME_PLAN:
+        raise ValueError(f"group size must be one of {sorted(THEME_PLAN)}, got {size}")
+    path = resolve_path(filename, size)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    rows = build_assignments(size, random.Random(seed))
+    check(size, rows)
+    write_pdf(path, size, rows)
+    return path, rows
+
+
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--seed", type=int, default=2950)
-    ap.add_argument("--groups", default=str(HERE / "data/groups.tsv"))
-    ap.add_argument("--out", default=str(HERE / "output"))
+    ap = argparse.ArgumentParser(description="Generate one Phase 5 oral exam sheet.")
+    ap.add_argument("size", type=int, help="number of students in the group (1-4)")
+    ap.add_argument("filename", nargs="?", help="PDF name, e.g. group12_exam (default: exam_<size>_students.pdf)")
+    ap.add_argument("--seed", type=int, help="random seed for a reproducible draw")
     args = ap.parse_args()
 
-    rng = random.Random(args.seed)
-    out = Path(args.out)
-    out.mkdir(exist_ok=True)
-    with open(args.groups) as f:
-        groups = [(int(r["id"]), int(r["Group Size"])) for r in csv.DictReader(f, delimiter="\t")]
-
-    all_rows = []
-    for gid, size in groups:
-        rows = build_assignments(size, rng)
-        check(size, rows)
-        write_pdf(out / f"group_{gid:02d}.pdf", gid, size, rows)
-        all_rows += [{"group": gid, "size": size, **{k: r[k] for k in ("order", "student", "theme", "qid", "text")}}
-                     for r in rows]
-
-    with open(out / "all_assignments.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["group", "size", "order", "student", "theme", "qid", "text"])
-        w.writeheader()
-        w.writerows(all_rows)
-    print(f"{len(groups)} PDFs, {len(all_rows)} questions, "
-          f"{sum(s for _, s in groups)} students -> {out}/")
+    if args.size not in THEME_PLAN:
+        ap.error(f"size must be one of {sorted(THEME_PLAN)}")
+    path, rows = make_exam(args.size, args.filename, args.seed)
+    print(f"Saved {path}")
+    for r in rows:
+        print(f"  Q{r['order']}  {r['student']}  {r['qid']}")
 
 
 if __name__ == "__main__":
