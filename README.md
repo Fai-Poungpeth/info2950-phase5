@@ -55,10 +55,10 @@ Give the number of students in the group, and optionally a filename.
 **From the terminal:**
 
 ```bash
-.venv/bin/python make_exam_pdfs.py 3 group12_exam
+.venv/bin/python make_exam_pdfs.py 3 "file_name"
 ```
 
-This saves `output/group12_exam.pdf` and lists the questions it drew:
+This saves `output/file_name.pdf` and lists the questions it drew:
 
 ```
 Saved .../output/group12_exam.pdf
@@ -72,7 +72,7 @@ More examples:
 ```bash
 .venv/bin/python make_exam_pdfs.py 2                            # no name → output/exam_2_students.pdf
 .venv/bin/python make_exam_pdfs.py 4 ~/Desktop/makeup.pdf       # save somewhere specific
-.venv/bin/python make_exam_pdfs.py 3 group12_exam --seed 7      # same questions every time
+.venv/bin/python make_exam_pdfs.py 3 "file_name" --seed 7      # same questions every time and specifying file name
 ```
 
 **From Python** (with this folder as the working directory):
